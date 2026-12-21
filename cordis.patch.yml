@@ -1,0 +1,9 @@
+# dsh-txt-reader bundle patch.
+#
+# One Host row mounts the package. The Host half is empty: the reader lives
+# entirely in the browser half (client.js), which reads TXT files the user
+# picks or drops into the page and keeps them in IndexedDB.
+- insert:
+    - id: txt-reader
+      name: dsh-txt-reader
+      config: {}

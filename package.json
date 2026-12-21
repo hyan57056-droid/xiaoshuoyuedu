@@ -1,0 +1,58 @@
+{
+  "name": "dsh-txt-reader",
+  "version": "0.1.0",
+  "description": "Floating TXT reader over the page top: import local TXT, continuous auto-scroll, disguisable look and one-key hiding. · 顶部浮层 TXT 阅读器：导入本地 TXT，连续自动滚屏阅读，外观低调可伪装、可一键隐藏。",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "HeYan",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "txt",
+    "reader",
+    "novel",
+    "teleprompter"
+  ],
+  "homepage": "https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu.git"
+  },
+  "bugs": {
+    "url": "https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "slots",
+        "locale"
+      ]
+    }
+  }
+}

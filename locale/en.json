@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TXT reader",
+    "description": "Reads a TXT file in a panel that opens across the top of the page. Add a file with Choose TXT or by dropping it on the panel, then scroll continuously by hand or let it auto-scroll at your own speed. The panel title reads \"Document preview\" and the background is solid by default, so it looks like an ordinary read-only preview; opacity, font size, height and width are adjustable, and Ctrl+Shift+H hides it instantly. Text stays in this browser only: books are cached in IndexedDB and settings plus reading position in local storage, so they survive a refresh but never leave this machine. Files above 20 MB and non-text files are rejected. Turning the plugin off removes the panel and its button."
+  }
+}
