@@ -15,13 +15,13 @@
     "novel",
     "teleprompter"
   ],
-  "homepage": "https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu#readme",
+  "homepage": "https://github.com/hyan57056-droid/xiaoshuoyuedu#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu.git"
+    "url": "git+https://github.com/hyan57056-droid/xiaoshuoyuedu.git"
   },
   "bugs": {
-    "url": "https://gitee.com/heyanxiangmoyu/xiaoshuoyeudu/issues"
+    "url": "https://github.com/hyan57056-droid/xiaoshuoyuedu/issues"
   },
   "exports": {
     ".": "./index.js",

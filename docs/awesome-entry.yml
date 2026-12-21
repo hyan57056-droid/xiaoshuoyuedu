@@ -1,0 +1,7 @@
+url: https://github.com/hyan57056-droid/xiaoshuoyuedu
+name: hyan57056-droid/xiaoshuoyuedu
+category: ui
+icon: https://raw.githubusercontent.com/hyan57056-droid/xiaoshuoyuedu/master/docs/icon-180.png
+description:
+  en: Floating TXT reader over the top of the page with continuous auto-scroll, adjustable size and opacity, and one-key hiding.
+  zh: 页面顶部浮层 TXT 阅读器，支持连续自动滚屏、尺寸与不透明度自由调节，以及一键隐藏。
